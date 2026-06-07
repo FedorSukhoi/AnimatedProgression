@@ -1,0 +1,1 @@
+This project is a part of work for an analysis of the renewable energy usage in the EU. The resulting work is an article written for impakter.com and a CEU Quant Lab Markets & Insights Newsteller on data centre waste heat recovery
